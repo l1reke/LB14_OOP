@@ -1,0 +1,16 @@
+D:\Project\oop14\oop14\obj\Debug\net10.0-windows\oop14.csproj.GenerateResource.cache
+D:\Project\oop14\oop14\obj\Debug\net10.0-windows\oop14.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\oop14\oop14\obj\Debug\net10.0-windows\oop14.AssemblyInfoInputs.cache
+D:\Project\oop14\oop14\obj\Debug\net10.0-windows\oop14.AssemblyInfo.cs
+D:\Project\oop14\oop14\obj\Debug\net10.0-windows\oop14.csproj.CoreCompileInputs.cache
+D:\Project\oop14\oop14\bin\Debug\net10.0-windows\oop14.exe
+D:\Project\oop14\oop14\bin\Debug\net10.0-windows\oop14.deps.json
+D:\Project\oop14\oop14\bin\Debug\net10.0-windows\oop14.runtimeconfig.json
+D:\Project\oop14\oop14\bin\Debug\net10.0-windows\oop14.dll
+D:\Project\oop14\oop14\bin\Debug\net10.0-windows\oop14.pdb
+D:\Project\oop14\oop14\obj\Debug\net10.0-windows\oop14.dll
+D:\Project\oop14\oop14\obj\Debug\net10.0-windows\refint\oop14.dll
+D:\Project\oop14\oop14\obj\Debug\net10.0-windows\oop14.pdb
+D:\Project\oop14\oop14\obj\Debug\net10.0-windows\oop14.genruntimeconfig.cache
+D:\Project\oop14\oop14\obj\Debug\net10.0-windows\ref\oop14.dll
+D:\Project\oop14\oop14\obj\Debug\net10.0-windows\oop14.Form1.resources
